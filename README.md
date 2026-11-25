@@ -1,5 +1,5 @@
-- nom :
-- prénom :
+- nom : Théo
+- prénom : Philbert
 - URL Netlify :
 
 # Travail
