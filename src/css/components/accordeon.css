@@ -1,3 +1,55 @@
-/**
-* Accordeon
-*/
+.accordeon {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.accordeon > details {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  min-width: 0;
+}
+
+.accordeon > details[open] {
+  flex: 2 1 0;
+  gap: 4rem;
+}
+
+.accordeon > details > summary {
+  flex: 0 0 auto;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordeon > details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordeon > details > summary img {
+  display: block;
+  width: 15rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.accordeon > details[open] > div {
+  flex: 1;
+}
+
+@media (max-width: 700px) {
+  .accordeon {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .accordeon > details,
+  .accordeon > details[open] {
+    flex: none;
+    gap: 1rem;
+  }
+
+  .accordeon > details > summary img {
+    width: min(30vw, 15rem);
+  }
+}
